@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface: 15 17 21;
+  --surface-raised: 24 27 35;
+  --surface-overlay: 32 36 46;
+  --ring-brand: 56 189 248;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  @apply min-h-dvh bg-zinc-950 text-zinc-100 antialiased;
+  background-image:
+    radial-gradient(ellipse 120% 80% at 50% -30%, rgb(56 189 248 / 0.12), transparent 55%),
+    radial-gradient(ellipse 80% 50% at 100% 0%, rgb(139 92 246 / 0.06), transparent 45%);
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(63 63 70) transparent;
+  }
+}
